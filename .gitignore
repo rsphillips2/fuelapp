@@ -1,0 +1,27 @@
+# Java / Maven
+volunteerNexus-api/target/
+volunteerNexus-api/.mvn/
+*.class
+*.jar
+*.war
+
+# Node / Vite
+volunteerNexus-ui/node_modules/
+volunteerNexus-ui/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/
+
+# Claude internal
+.claude/
